@@ -4,4 +4,7 @@ docs/
 docs_later/
 .env
 __pycache__/
-eval/results.json
+eval/*_results.json
+debug_search.py
+check_scores.py
+show_fails.py
